@@ -1,12 +1,12 @@
-const propuesta = "Mejorar la comunicación del barrio"
-let tieneLenguajeClaro = true
-let pideDatosNecesarios = true
+const propuesta = "¿Esta noticia es real?"
+let comparacionredsocial = true
+let diapublicado = true
 
-console.log("Revisión de propuesta comunitaria")
+console.log("Revisión de la noticia")
 console.log("Propuesta:", propuesta)
 
-if (tieneLenguajeClaro === true && pideDatosNecesarios === true) {
-  console.log("La propuesta está lista para ser compartida con la comunidad.")
+if (comparacionredsocial === true && diapublicado === true) {
+  console.log("La noticia está lista para ser compartida con la comunidad.")
 } else {
-  console.log("La propuesta debe revisarse antes de compartirse.")
+  console.log("La noticia debe revisarse antes de compartirse.")
 }

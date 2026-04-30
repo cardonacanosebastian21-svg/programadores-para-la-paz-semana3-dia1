@@ -1,7 +1,7 @@
 const fuente = "confiable"
 let informacionVerificada = true
 
-console.log("Algoritmo de verificación de información")
+console.log("Algoritmo para verificación de información")
 console.log("Fuente revisada:", fuente)
 console.log("¿La información fue verificada?", informacionVerificada)
 
